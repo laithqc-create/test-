@@ -1,0 +1,56 @@
+# FastAPI and ASGI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+databases[sqlite]==0.7.0
+
+# Telegram
+telethon==1.34.0
+pyaes==1.6.1
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+cryptography==41.0.7
+
+# Utilities
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+pyjwt==2.8.0
+requests==2.31.0
+
+# Email
+email-validator==2.1.0
+
+# CORS
+fastapi-cors==0.1.0
+
+# Development
+python-dateutil==2.8.2
+pytz==2023.3
+
+# MT4/MT5
+pywin32==306  # Windows only, for advanced MT4 integration
+
+# cTrader
+websockets==12.0
+aiohttp==3.9.1
+
+# Multi-platform support
+pycryptodome==3.19.0  # For encryption
+
+# MT4/MT5 Integration
+pymt5adapter==0.1.0  # MT5 Python adapter
+MetaTrader5==5.0.43  # Official MT5 Python API
+
+# cTrader Integration
+ctrader-openapi==1.0.0  # cTrader OpenAPI wrapper
+
+# WebSocket and Async
+websocket-client==1.6.1
